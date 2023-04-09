@@ -1,5 +1,6 @@
-<table align="center"><tr><td align="center" width="400">
-<h1>My Windows Programs</h1>
+<table align="center"><tr><td align="center" width="1000">
+<h1>Meus Programas do Windows</h1>
+<p>Documentação de como instalar e utilizar os programas que utilizo no Windows 10/11.</p>
 </td></tr></table>
 
 ---
