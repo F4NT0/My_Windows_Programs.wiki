@@ -1,7 +1,17 @@
-# $$\mathbb{\color{lightblue}MY \space WINDOWS \space CONFIGURATION}$$
+<table align="center"><tr><td align="center" width="400">
+<h1>My Windows Programs</h1>
+</td></tr></table>
 
 ---
 
-## $\mathbb{\color{orange}Glossary}$
+## Glossary
 
-- [Test](https://stackoverflow.com/questions/22526873/windows-ascii-character-html-entity-unicode)
+- [Flameshot]()
+- [Screen Recorder Pro]()
+- [Windows Terminal]()
+- [Visual Studio Code]()
+- [Git]()
+- [Github CLI]()
+- [Visual Studio]()
+- [Python]()
+- [.NET core]()
