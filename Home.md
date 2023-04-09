@@ -6,7 +6,7 @@
 
 ## Glossary
 
-- [Flameshot]()
+- [Flameshot](https://github.com/F4NT0/My_Windows_Programs/wiki/Flameshot)
 - [Screen Recorder Pro]()
 - [Windows Terminal]()
 - [Visual Studio Code]()
