@@ -12,39 +12,39 @@
 
 Acesse o site e clique no botão Download
 
-<img src="../Flameshot_Images/1.png">
+<img src="Flameshot_Images/1.png">
 
 Deve aparecer as opções de Download, onde escolhemos a opção do Windows.
 
-<img src="../Flameshot_Images/2.png">
+<img src="Flameshot_Images/2.png">
 
 Deixe baixar o arquivo `.msi` que é o instalador do programa.
 
-<img src="../Flameshot_Images/3.png">
+<img src="Flameshot_Images/3.png">
 
 Inicie o instalador e esta vai ser a primeira página que você vai ver.
 
-<img src="../Flameshot_Images/4.png">
+<img src="Flameshot_Images/4.png">
 
 Aceite os termos da licença.
 
-<img src="../Flameshot_Images/5.png">
+<img src="Flameshot_Images/5.png">
 
 Selecione o local onde o programa vai ser salvo.
 
-<img src="../Flameshot_Images/6.png">
+<img src="Flameshot_Images/6.png">
 
 Comece a instalação ($\color{red}Necessita \space permissão \space de \space Administrador$)
 
-<img src="../Flameshot_Images/7.png">
+<img src="Flameshot_Images/7.png">
 
 Deixe finalizar a instalação.
 
-<img src="../Flameshot_Images/8.png">
+<img src="Flameshot_Images/8.png">
 
 Instalação do Programa Finalizado.
 
-<img src="../Flameshot_Images/9.png">
+<img src="Flameshot_Images/9.png">
 
 ---
 
@@ -52,41 +52,41 @@ Instalação do Programa Finalizado.
 
 Agora precisamos colocar para que o Flameshot inicialize junto com o Windows, onde deve aparecer na página de `Inicializar` do Gerenciador de Tarefas.
 
-<img src="../Flameshot_Images/10.png">
+<img src="Flameshot_Images/10.png">
 
 Acesse a página de `Configurações` do computador e clique na opção `Facilidade de Acesso`.
 
-<img src="../Flameshot_Images/11.png">
+<img src="Flameshot_Images/11.png">
 
 Clique na esquerda na opção `Teclado`.
 
-<img src="../Flameshot_Images/12.png">
+<img src="Flameshot_Images/12.png">
 
 Verifique se a opção do `Atalho do Print Screen` está Desativado.
 
-<img src="../Flameshot_Images/13.png">
+<img src="Flameshot_Images/13.png">
 
 Acesse o programa pela busca do windows e clique na opção de `Abrir > Abrir local do arquivo`.
 
-<img src="../Flameshot_Images/14.jpg">
+<img src="Flameshot_Images/14.jpg">
 
 Copie o arquivo nesta pasta.
 
-<img src="../Flameshot_Images/15.jpg">
+<img src="Flameshot_Images/15.jpg">
 
 Abra o `Executar` com <kbd><font face=Wingdings>&#xff;</font></kbd> + <kbd>R</kbd>.
 
 Escreva $\mathtt{\color{orange}shell:startup}$ no `Executar`, isso vai abrir a página onde ficam os programas que iniciam junto com o windows.
 
-<img src="../Flameshot_Images/16.png">
+<img src="Flameshot_Images/16.png">
 
 Cole o executável do Flameshot nessa página
 
-<img src="../Flameshot_Images/17.jpg">
+<img src="Flameshot_Images/17.jpg">
 
 Pronto! agora o executável do Flameshot vai ser inicializado junto com o Windows, dai só precisa clicar no botão do teclado <kbd>Prt Sc</kbd> para tirar fotos.
 
-<img src="../Flameshot_Images/18.png">
+<img src="Flameshot_Images/18.png">
 
 ---
 
