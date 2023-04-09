@@ -7,12 +7,13 @@
 
 ## Glossary
 
+- [Clipchamp](https://github.com/F4NT0/My_Windows_Programs/wiki/Clipchamp)
 - [Flameshot](https://github.com/F4NT0/My_Windows_Programs/wiki/Flameshot)
 - [Screen Recorder Pro](https://github.com/F4NT0/My_Windows_Programs/wiki/Screen-Recorder-Pro)
-- [Windows Terminal]()
-- [Visual Studio Code]()
-- [Git]()
-- [Github CLI]()
-- [Visual Studio]()
-- [Python]()
-- [.NET core]()
+- [Windows Terminal - TBD]()
+- [Visual Studio Code - TBD]()
+- [Git - TBD]()
+- [Github CLI - TBD]()
+- [Visual Studio - TBD]()
+- [Python - TBD]()
+- [.NET core - TBD]()
